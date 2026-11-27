@@ -1,0 +1,28 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/
+
+# Saved models
+checkpoints/
+*.keras
+*.h5
+*.pth
+*.pt
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
